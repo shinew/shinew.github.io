@@ -1,1 +1,0 @@
-# shinew.github.io
