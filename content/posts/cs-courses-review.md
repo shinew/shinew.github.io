@@ -4,10 +4,10 @@ date: 2018-01-05T23:39:15-05:00
 draft: false
 ---
 
-Here are my thoughts on some upper-year courses I’ve taken. You may find these
-useful if you’re picking courses.
+Here are my thoughts on some upper-year (mostly CS) courses I’ve taken. You may
+find these useful if you’re picking courses.
 
-The below quantifies each course across 4 axes:
+The below measures each course across 4 attributes:
 - Interest - how interesting it is
 - Usefulness - how useful I've found the teachings in my day-to-day work
 - Difficulty - how hard it is
