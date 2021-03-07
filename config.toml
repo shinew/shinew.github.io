@@ -1,0 +1,4 @@
+baseURL = "https://shinexwang.com/"
+languageCode = "en-us"
+title = "Shine's Blog"
+theme = "ezhil"
