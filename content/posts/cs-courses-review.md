@@ -28,8 +28,6 @@ The below quantifies each course across 4 axes:
 
 # Reviews
 
----
-
 ## Concurrency (CS 343)
 
 **Pretty applied. If you dislike system-oriented programming or C++, this is not
