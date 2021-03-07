@@ -47,11 +47,11 @@ code editors) are concurrent, and the concepts this course teaches come up often
 if you work on low-/medium-level systems code.
 
 Like 246, the course culminates in a final group project of similar complexity.
-Hope you learned to time-manage and work in a team over your co-ops! 😂
+Hope you learned to time-manage and work in a team over your co-ops!
 
 There’s a decent amount of work as debugging concurrent programs is a pain in
 the ass, but since this course is mandatory for SE kids, they can’t make it too
-hard (because even below average students have to pass). 😛
+hard (because even below average students have to pass).
 
 ---
 
@@ -76,7 +76,7 @@ Despite sharing the name “computation” with 360, this course is vastly diffe
 in what it teaches - specifically, things with decimals, and how to do various
 math on a computer. And by doing math, I mean implementing equations in MATLAB
 with some fuzzy understanding of how they’re derived (because, hey, we know CS
-students can’t do real math on their own 😉).
+students can’t do real math on their own).
 
 There’s not much to say about this course - if you’re taking it, it’s probably
 because you want to take Graphics, are an engineer at heart, or dream of being a
@@ -168,7 +168,7 @@ you’ll learn how to use Hadoop, Spark, and all the other buzzwords in dept.
 At times, this course may seem *too* applied. The assignments are very
 practical - you’ll write programs that run on a Hadoop cluster In The Cloud™ to
 compute PageRank and classify text and whatnot. And experience the frustration
-of debugging large outputs first-hand 🙃.
+of debugging large outputs first-hand.
 
 ---
 
