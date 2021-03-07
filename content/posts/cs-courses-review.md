@@ -4,6 +4,8 @@ date: 2018-01-05T23:39:15-05:00
 draft: false
 ---
 
+# Summary
+
 Here are my thoughts on some upper-year (mostly CS) courses I’ve taken. You may
 find these useful if you’re picking courses.
 
@@ -26,7 +28,7 @@ The below measures each course across 4 attributes:
 | CS 486 | 3/5      | 4/5        | 1/5        | 1/5    |
 | CO 487 | 3/5      | 4/5        | 1/5        | 1/5    |
 
-# Reviews
+# Per-course Reviews
 
 ## Concurrency (CS 343)
 
