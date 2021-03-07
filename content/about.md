@@ -7,4 +7,4 @@ type: "page"
 
 Hi! I'm Shine Wang, a software engineer living in New York. I graduated with a
 Computer Science degree from the University of Waterloo. In my spare time, I
-enjoy reading, exercising, and cooking.
+enjoy reading, exercising, cooking, and playing with my dog Mochi.
