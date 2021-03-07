@@ -28,7 +28,7 @@ The below measures each course across four attributes:
 | CS 486 | 3/5      | 4/5        | 1/5        | 1/5    |
 | CO 487 | 3/5      | 4/5        | 1/5        | 1/5    |
 
-# Per-course Reviews
+# Course Reviews
 
 ## Concurrency (CS 343)
 
