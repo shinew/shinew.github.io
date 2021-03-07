@@ -8,10 +8,10 @@ Here are my thoughts on some upper-year courses I’ve taken. You may find these
 useful if you’re picking courses.
 
 The below quantifies each course across 4 axes:
-- Interest - how interesting I found the course
-- Usefulness - how useful I've found this course in my day-to-day job
-- Difficulty - how hard the course is
-- Effort - how much homework this course has
+- Interest - how interesting it is
+- Usefulness - how useful I've found the teachings in my day-to-day work
+- Difficulty - how hard it is
+- Effort - how much homework there is
 
 | Course | Interest | Usefulness | Difficulty | Effort |
 |--------|----------|------------|------------|--------|
