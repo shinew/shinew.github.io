@@ -1,6 +1,5 @@
 ---
 title: "About"
-date: 2021-03-07T12:20:25-05:00
 draft: false
 type: "page"
 ---
